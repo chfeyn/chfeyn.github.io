@@ -27,7 +27,7 @@
 html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Cinzel:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
 .cf { --ob:#0A0A0B; --gr:#131315; --gr2:#1B1B1E; --au:#C9A96A; --au2:#E8D3A0; --iv:#F2ECE0; --mut:#9B958A; --metal: linear-gradient(100deg,#5e3412 0%,#b9763a 9%,#f3d79c 20%,#d99a55 31%,#8f531f 42%,#e9b872 54%,#fff0c4 62%,#c07a38 73%,#7a431a 86%,#d9a35f 100%); --dome: linear-gradient(180deg,#fff6d6 0%,#f6d89a 14%,#d79a54 30%,#a8642a 46%,#6a3a14 52%,#b8743a 62%,#e8b56e 78%,#fbe3b0 90%,#a86a30 100%); --glint: linear-gradient(105deg,transparent 0%,transparent 38%,rgba(255,250,230,.95) 47%,rgba(255,250,230,0) 56%,transparent 100%);
-  font-family:'Jost',sans-serif; color:var(--iv); background:var(--ob); line-height:1.55; -webkit-font-smoothing:antialiased; overflow-x:hidden; max-width:100%; }
+  font-family:'Jost',sans-serif; color:var(--iv); background:var(--ob); line-height:1.55; -webkit-font-smoothing:antialiased; overflow-x:clip; max-width:100%; }
 .cf * { box-sizing:border-box; } .cf h1,.cf h2,.cf h3,.cf h4,.cf p { margin:0; }
 .cf button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; padding:0; -webkit-tap-highlight-color:transparent; }
 .cf a { color:inherit; text-decoration:none; }
@@ -65,7 +65,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 .cf .medw.film-playing .hero-mark { opacity:0; }
 .cf .hero-motion { position:absolute; z-index:6; right:0; bottom:18px; border:1px solid rgba(201,169,106,.35); border-radius:24px; min-height:44px; padding:5px 14px; font-size:12px; color:#E8D3A0; background:#141112; cursor:pointer; }
 .cf .hero-motion:focus-visible { outline:2px solid #E8D3A0; outline-offset:3px; }
-@media(prefers-reduced-motion:reduce) { .cf .hero-film,.cf .hero-motion { display:none !important; } .cf .medw.film-playing .hero-mark { opacity:1; } }
+@media(prefers-reduced-motion:reduce) { .cf .hero-film,.cf .hero-motion { display:none !important; } .cf .hglow { animation:none !important; } .cf .medw.film-playing .hero-mark { opacity:1; } }
 .cf .coinw { position:relative; width:300px; height:300px; transform-style:preserve-3d; z-index:3; }
 .cf .coin { position:absolute; inset:0; transform-style:preserve-3d; }
 .cf .coinw { width:400px; }
