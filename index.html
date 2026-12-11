@@ -47,6 +47,7 @@
 .cf .wl.wgold { background:var(--glint),var(--dome); background-size:260% 100%,100% 100%; background-repeat:no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent; animation:cf-glint 6s ease-in-out infinite; backface-visibility:hidden; filter:drop-shadow(0 3px 8px rgba(0,0,0,.55)); }
 .cf .wl.wbase { transform:translate(-50%,-50%) translateZ(12px); }
 .cf .wl.wback { transform:translate(-50%,-50%) rotateY(180deg) translateZ(12px); }
+.cf .wl .rf { display:inline-block; transform:scaleX(-1); }
 .cf .shine { position:absolute; inset:-45%; background:linear-gradient(115deg,transparent 42%,rgba(255,252,238,.55) 50%,transparent 58%); animation:cf-shine 5.4s ease-in-out infinite; }
 @keyframes cf-shine { 0%,52% { transform:translateX(-62%); } 88%,100% { transform:translateX(62%); } }
 .cf .rim { position:absolute; left:50%; top:50%; width:27px; height:18px; margin:-9px 0 0 -13.5px; backface-visibility:hidden; background:linear-gradient(180deg,#a3742f,#5e3c12 48%,#c99a4e); }
@@ -183,7 +184,7 @@
   </div>
   <div class="medw" id="cf-med" role="img" aria-label="The name CHFEYN as a slowly rotating three-dimensional gold wordmark">
     <div class="orbit o1"><i></i></div><div class="orbit o2"><i></i></div>
-    <div class="coinw"><div class="coin" id="cf-coin"><span class="wl wgold wbase">CHFEYN</span></div></div>
+    <div class="coinw"><div class="coin" id="cf-coin"><span class="wl wgold wbase">CH<span class="rf">F</span>EYN</span></div></div>
     <div class="cshadow"></div>
     <div class="motto">DESIGN · BUILD · SECURE</div>
   </div>
@@ -378,7 +379,7 @@
 
   /* medallion: rim segments, sparks, spin + pointer tilt */
   var coin = $('#cf-coin'), coinw = root.querySelector('.coinw'), medw = $('#cf-med');
-  if(coin){ var WN = 24, wc = document.createElement('span'); wc.className = 'wl wgold wback'; wc.textContent = 'CHFEYN'; for(var wi = 0; wi < WN; wi++){ var l = document.createElement('span'); l.className = 'wl'; l.textContent = 'CHFEYN'; var z = -11 + (22 * wi / (WN - 1)); l.style.setProperty('--z', z.toFixed(2) + 'px'); var t = wi / (WN - 1); l.style.color = 'rgb(' + Math.round(154 - 90 * t) + ',' + Math.round(107 - 68 * t) + ',' + Math.round(40 - 27 * t) + ')'; coin.insertBefore(l, coin.firstChild); } coin.appendChild(wc); }
+  if(coin){ var WN = 24, wc = document.createElement('span'); wc.className = 'wl wgold wback'; wc.innerHTML = 'CH<span class="rf">F</span>EYN'; for(var wi = 0; wi < WN; wi++){ var l = document.createElement('span'); l.className = 'wl'; l.innerHTML = 'CH<span class="rf">F</span>EYN'; var z = -11 + (22 * wi / (WN - 1)); l.style.setProperty('--z', z.toFixed(2) + 'px'); var t = wi / (WN - 1); l.style.color = 'rgb(' + Math.round(154 - 90 * t) + ',' + Math.round(107 - 68 * t) + ',' + Math.round(40 - 27 * t) + ')'; coin.insertBefore(l, coin.firstChild); } coin.appendChild(wc); }
   if(medw && !reduced){ for(var si = 0; si < 6; si++){ var sp = document.createElement('i'); sp.className = 'spark'; sp.style.left = (12 + si * 15) + '%'; sp.style.animationDelay = (si * 1.1) + 's'; medw.appendChild(sp); } }
   if(coin){
     var base = 0, tx = 0, ty = 0, last = performance.now();
