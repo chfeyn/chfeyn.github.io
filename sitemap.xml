@@ -3,11 +3,19 @@
   <url><loc>https://chfeyn.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/"/>
+  </url>
+  <url><loc>https://chfeyn.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/"/>
   </url>
   <url><loc>https://chfeyn.com/ar/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/"/>
   </url>
   <url><loc>https://chfeyn.com/founder/</loc>
