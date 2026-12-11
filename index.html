@@ -59,6 +59,13 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 .cf .hero-n { display:flex; gap:34px; margin-top:46px; flex-wrap:wrap; } .cf .hero-n div b { display:block; font-family:'Cormorant Garamond'; font-size:30px; line-height:1; background:var(--glint),var(--dome); background-size:260% 100%,100% 100%; background-repeat:no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent; animation:cf-glint 6s ease-in-out infinite; } .cf .hero-n div span { font-size:12.5px; color:var(--mut); letter-spacing:.06em; }
 .cf .medw { position:relative; width:100%; max-width:470px; margin:0 auto; aspect-ratio:1/1.06; display:grid; place-items:center; perspective:1200px; transform-style:preserve-3d; }
 .cf .hero-mark { position:absolute; z-index:3; left:50%; top:50%; transform:translate(-50%,-50%); display:block; width:100%; height:auto; }
+
+.cf .hero-film { position:absolute; z-index:4; left:50%; top:50%; width:132.35%; height:auto; transform:translate(-50%,-50%); display:block; opacity:0; pointer-events:none; mask-image:radial-gradient(ellipse, #000 53%, transparent 78%); }
+.cf .medw.film-playing .hero-film { opacity:1; }
+.cf .medw.film-playing .hero-mark { opacity:0; }
+.cf .hero-motion { position:absolute; z-index:6; right:0; bottom:18px; border:1px solid rgba(201,169,106,.35); border-radius:24px; min-height:44px; padding:5px 14px; font-size:12px; color:#E8D3A0; background:#141112; cursor:pointer; }
+.cf .hero-motion:focus-visible { outline:2px solid #E8D3A0; outline-offset:3px; }
+@media(prefers-reduced-motion:reduce) { .cf .hero-film,.cf .hero-motion { display:none !important; } .cf .medw.film-playing .hero-mark { opacity:1; } }
 .cf .coinw { position:relative; width:300px; height:300px; transform-style:preserve-3d; z-index:3; }
 .cf .coin { position:absolute; inset:0; transform-style:preserve-3d; }
 .cf .coinw { width:400px; }
@@ -219,6 +226,8 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
   <div class="medw" id="cf-med">
     <div class="hglow" aria-hidden="true"></div>
     <img class="hero-mark" src="assets/chfeyn-logo.png" width="4282" height="1324" alt="CHFEYN" decoding="async">
+    <video class="hero-film" muted playsinline preload="none" width="900" height="900" aria-hidden="true" data-src="assets/chfeyn-motion.txt"></video>
+    <button class="hero-motion" type="button" hidden>Play logo animation</button>
     <div class="cshadow"></div>
     <div class="motto">DESIGN · BUILD · SECURE</div>
   </div>
@@ -430,6 +439,40 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
   /* Ambient sparks around the approved hero mark. */
   var medw = $('#cf-med');
   if(medw && !reduced){ for(var si = 0; si < 6; si++){ var sp = document.createElement('i'); sp.className = 'spark'; sp.style.left = (12 + si * 15) + '%'; sp.style.animationDelay = (si * 1.1) + 's'; medw.appendChild(sp); } }
+
+  /* Play the approved 18-second logo reveal once when visible. */
+  var film = root.querySelector('.hero-film'), motionButton = root.querySelector('.hero-motion');
+  if (film && motionButton && medw && !reduced) {
+    var pref = window.matchMedia('(prefers-reduced-motion: reduce)'), visible = false, started = false;
+    var startFilm = function(){
+      if (pref.matches) return;
+      if (!film.getAttribute('src')) {
+        if (film.dataset.loading) return;
+        film.dataset.loading = '1';
+        fetch(film.dataset.src).then(function(r){ if (!r.ok) throw Error('Animation unavailable'); return r.text(); }).then(function(encoded){
+          var bin = Uint8Array.from(atob(encoded),function(ch){return ch.charCodeAt(0);});
+          film.src = URL.createObjectURL(new Blob([bin],{type:'video/mp4'}));
+          if (!pref.matches && visible) startFilm(); else motionButton.textContent = 'Play logo animation';
+        }).catch(function(){ motionButton.hidden = true; });
+        return;
+      }
+      film.muted = true;
+      film.play().catch(function(){ if (film.paused) motionButton.textContent = 'Play logo animation'; });
+    };
+    motionButton.hidden = false;
+    motionButton.addEventListener('click',function(){ if (!film.paused) film.pause(); else { visible = true; started = true; startFilm(); } });
+    film.addEventListener('playing',function(){ medw.classList.add('film-playing'); motionButton.textContent = 'Pause logo animation'; });
+    film.addEventListener('pause',function(){ motionButton.textContent = film.ended ? 'Replay logo animation' : 'Resume logo animation'; });
+    film.addEventListener('ended',function(){ medw.classList.remove('film-playing'); motionButton.textContent = 'Replay logo animation'; });
+    film.addEventListener('error',function(){ medw.classList.remove('film-playing'); motionButton.hidden = true; });
+    pref.addEventListener('change',function(e){ if (e.matches){ film.pause(); medw.classList.remove('film-playing'); } });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(entries){
+      visible = entries[0].isIntersecting && entries[0].intersectionRatio >= .28;
+      if (visible && !started){ started = true; startFilm(); }
+      if (!visible && !film.paused){ film.pause(); medw.classList.remove('film-playing'); }
+    },{threshold:.28}).observe(medw);
+    else { visible = true; started = true; startFilm(); }
+  }
 
   /* lens */
   var stage = $('#cf-stage'), sc = $('#cf-sc'), bl = $('#cf-bl'), gl = $('#cf-gl'), ring = $('#cf-ring'), ringb = $('#cf-ringb'), hint = $('#cf-lhint');
