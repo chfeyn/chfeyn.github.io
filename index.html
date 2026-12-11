@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dowdC+BWDJp8/LA7IJclD0/T51jsdO7FzbfE8WD2Mn4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-PXlaBlyGHOC8xnE5XdPet4WqfoO6eYSkX1l2CsLF7YA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHFEYN | Web Design, Build & Security Studio</title>
@@ -21,6 +21,40 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..650;1,6..72,400..650&amp;display=swap">
+<style>
+.cf #brief {padding-top:105px;padding-bottom:110px;border-top:1px solid rgba(201,169,106,.21)}
+.cf .bp-head{max-width:720px;margin-bottom:34px}
+.cf .bp-head h2{margin:15px 0 13px}
+.cf .bp-head p{color:#d0c7b7;max-width:580px;font-size:17px;line-height:1.55}
+.cf .bp-head .mono span{margin-inline-start:8px;color:#d6b879}
+.cf .bp-shell{border-radius:24px;border:1px solid #645031;display:grid;grid-template-columns:minmax(185px,245px) minmax(0,1fr);overflow:hidden;background:radial-gradient(ellipse at 95% 0%,rgba(112,75,24,.19),transparent 55%),#141315;box-shadow:0 22px 70px -38px #000}
+.cf .bp-rail{padding:34px 24px;border-inline-end:1px solid #423626;background:rgba(8,8,9,.31)}
+.cf .bp-rail ol{list-style:none;margin:18px 0 30px;padding:0;display:grid;gap:14px}
+.cf .bp-rail li{font-size:13px;color:#b7ad9b;display:flex;gap:10px;align-items:center}
+.cf .bp-rail li b{font-family:monospace;color:#b1a182;min-width:25px;display:inline-grid;place-items:center;border:1px solid #4d412e;border-radius:50%;height:25px;font-size:11px}
+.cf .bp-rail li[aria-current=step]{color:#ffe3a9;font-weight:700}.cf .bp-rail li[aria-current=step] b{background:#e8cd8e;color:#16110a;border-color:#e8cd8e}
+.cf .bp-privacy,.cf .bp-muted{font-size:13px;line-height:1.55;color:#bdb3a0}
+.cf .bp-main{padding:34px 38px;min-width:0;min-height:375px}
+.cf .bp-main .bp-kicker{font-family:monospace;color:#dfbd7b;letter-spacing:.16em;text-transform:uppercase;font-size:11px;margin-bottom:11px;font-weight:700}
+.cf .bp-main h3{font-family:Newsreader,Georgia,serif;font-size:clamp(28px,3.1vw,44px);line-height:1.04;color:#f6ecd9;margin:0 0 9px;font-weight:500;outline-offset:5px}
+.cf .bp-intro{color:#d0c7b7;font-size:15px;margin-bottom:20px;line-height:1.5}
+.cf .bp-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 0}
+.cf .bp-choice{border:1px solid #52452f;background:#1c1917;border-radius:11px;min-height:58px;text-align:left;padding:10px 14px;display:grid;gap:3px;line-height:1.25;color:#f4ebd9;transition:background .18s,border .18s}
+.cf .bp-choice:hover,.cf .bp-choice[aria-pressed=true]{background:#302717;border-color:#d7b778}
+.cf .bp-choice span{font-size:12px;color:#c7bba6}.cf .bp-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.cf .bp-actions .pill:disabled{opacity:.42;cursor:not-allowed}.cf .bp-actions a,.cf .bp-actions button{min-height:44px}
+.cf .bp-back{font-size:14px;color:#e7c989;padding:8px 12px;background:none;border:1px solid #665237;border-radius:999px}
+.cf .bp-price{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.cf .bp-tile{border:1px solid #51442f;background:#191715;border-radius:10px;padding:12px}.cf .bp-tile dt{font-size:12px;color:#d0c3ad}.cf .bp-tile dd{margin:5px 0 0;font-size:17px;color:#f2d394;font-weight:650}
+.cf .bp-reasons{padding-left:18px;color:#dcd3c3;font-size:14px;line-height:1.55;display:grid;gap:4px;margin:16px 0}
+.cf .bp-fields{display:grid;gap:10px;margin-top:13px;max-width:540px}.cf .bp-fields label{font-size:13px;color:#e6d9c3;display:grid;gap:5px}.cf .bp-fields input{border:1px solid #665237;border-radius:8px;background:#0e0e10;padding:10px;color:white;min-height:44px;font:inherit}
+.cf .bp-status{min-height:18px;margin-top:8px;font-size:13px;color:#edce91}
+.cf .bp-chip{display:inline-block;border:1px solid #5c492c;color:#efcf93;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px}
+.cf .bp-main :focus-visible{outline:2px solid #f2d394;outline-offset:3px}
+@media(max-width:680px){.cf #brief{padding-top:70px;padding-bottom:70px}.cf .bp-shell{grid-template-columns:1fr;border-radius:17px}.cf .bp-rail{padding:14px 13px;border-inline-end:none;border-bottom:1px solid #423626}.cf .bp-rail>p{display:none}.cf .bp-rail ol{grid-template-columns:repeat(3,1fr);gap:5px;margin:0}.cf .bp-rail li{gap:5px;font-size:10px;line-height:1.2}.cf .bp-rail li b{min-width:20px;height:20px;font-size:9px}.cf .bp-main{padding:19px 13px;min-height:0}.cf .bp-opts{grid-template-columns:1fr;gap:7px}.cf .bp-head{margin-bottom:20px}.cf .bp-head p{font-size:15px}.cf .bp-choice{min-height:48px}.cf .bp-price{gap:7px}.cf .bp-tile{padding:9px}}
+@media(prefers-reduced-motion:reduce){.cf .bp-choice{transition:none}}
+.cf .bp-main{scroll-margin-top:94px}.cf .bp-actions+.bp-muted{margin-top:12px}.cf .bp-tile dd{overflow-wrap:anywhere}
+.cf .bp-road{margin:16px 0;padding:12px;border:1px solid #57462d;border-radius:10px;background:#1a1713}.cf .bp-road h4{margin:0 0 6px;color:#f3d69f;font-size:14px}.cf .bp-road ol{margin:0;padding-left:19px;display:grid;gap:5px;color:#d3c9b7;font-size:13px;line-height:1.5}.cf .bp-sizing{margin-top:6px}
+</style>
 </head>
 <body>
 <!-- CHFEYN homepage section - luxury gold-on-dark studio site -->
@@ -388,30 +422,22 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
   </div>
 </section>
 
-<section class="sec rvl" id="brief"><div class="brief">
-  <div>
-    <div class="mono">Begin</div>
-    <h2>Tell us what <em>you are building.</em></h2>
-    <p class="sub" style="margin-bottom:24px">Answer in about a minute. We reply personally within one business day, with honest advice even if you never hire us.</p>
-    <div class="note" style="margin:0">No forms stored. Your brief opens in your own email.</div>
-    <div class="note" style="margin:14px 0 0">Prefer to talk? <a href="tel:+13474845219" style="color:var(--au)">+1 347-484-5219</a> (Phone &amp; <a href="https://wa.me/13474845219" style="color:var(--au)">WhatsApp</a>)</div>
+<section class="sec" id="brief" aria-labelledby="bp-title">
+  <div class="bp-head">
+    <div class="mono">The Chfeyn concierge <span aria-hidden="true">✦</span></div>
+    <h2 id="bp-title">Build your <em>project.</em></h2>
+    <p>Follow the questions that fit your business. Leave with a plan that tells you what to build and why.</p>
   </div>
-  <div class="bf">
-    <h4>What are we making?</h4><div class="chips" data-k="type"><button class="chip on">Online store</button><button class="chip">Brand site</button><button class="chip">Booking / reservations</button><button class="chip">Restaurant / café</button><button class="chip">Membership / community</button><button class="chip">Mobile app</button><button class="chip">Company system: ops + finance</button><button class="chip">Something else</button></div>
-    <h4>Do you have a site today?</h4><div class="chips" data-k="stage"><button class="chip on">No, starting fresh</button><button class="chip">Yes, needs a rebuild</button><button class="chip">Yes, needs security work</button></div>
-    <h4>Timeline</h4><div class="chips" data-k="when"><button class="chip">Yesterday</button><button class="chip on">1–2 months</button><button class="chip">Flexible</button></div>
-    <h4>Budget</h4><div class="chips" data-k="budget"><button class="chip">Founding offer</button><button class="chip">$3k – 8k</button><button class="chip">$8k – 20k</button><button class="chip">$20k+</button></div>
-    <h4>You</h4>
-    <div class="fld">
-      <input id="cf-name" placeholder="Your name" autocomplete="name" />
-      <input id="cf-brand" placeholder="Brand / company" />
-      <input class="full" id="cf-email" type="email" placeholder="Email" autocomplete="email" inputmode="email" />
-      <textarea class="full" id="cf-notes" placeholder="Anything else? A sentence is plenty."></textarea>
-    </div>
-    <div class="err" id="cf-err" style="display:none">We need a valid email to reply to you.</div>
-    <div class="out"><pre id="cf-prev"></pre><div class="row"><button class="pill" id="cf-send">Send the brief</button><button class="pill line" id="cf-copy">Copy</button></div></div>
+  <div class="bp-shell">
+    <aside class="bp-rail" aria-label="Your route">
+      <p class="mono">Your route</p>
+      <ol><li data-bp-rail="scope"><b>01</b> Shape the project</li><li data-bp-rail="detail"><b>02</b> Define the details</li><li data-bp-rail="result"><b>03</b> Get your Blueprint</li></ol>
+      <p class="bp-privacy">Your answers stay on this page unless you choose to share them.</p>
+    </aside>
+    <div class="bp-main" id="bp-main" aria-live="polite"></div>
   </div>
-</div></section>
+  <noscript><p>To discuss a project without the interactive guide, email <a href="mailto:chfeyn@gmail.com">chfeyn@gmail.com</a>.</p></noscript>
+</section>
 
 <footer class="foot">
   <img class="lg-foot" src="assets/chfeyn-logo.png" alt="Chfeyn" />
@@ -555,26 +581,128 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
     card.addEventListener('pointerleave', function(){ card.style.transform = ''; if(glare) glare.style.background = 'none'; });
   }); }
 
-  /* brief builder */
-  var prev = $('#cf-prev');
-  function chipVal(k){ var b = root.querySelector('.chips[data-k="' + k + '"] .chip.on'); return b ? b.textContent : ''; }
-  function val(id){ var el = $(id); return el ? el.value.trim() : ''; }
-  function briefText(){
-    return ['New project brief for Chfeyn','','Project type: ' + chipVal('type'),'Stage: ' + chipVal('stage'),'Timeline: ' + chipVal('when'),'Budget: ' + chipVal('budget'),'','Name: ' + (val('#cf-name') || '-'),'Brand: ' + (val('#cf-brand') || '-'),'Email: ' + (val('#cf-email') || '-'),'','Notes: ' + (val('#cf-notes') || '-')].join('\n');
-  }
-  function refresh(){ if(prev) prev.textContent = briefText(); }
-  $$('.chips').forEach(function(g){ Array.prototype.forEach.call(g.querySelectorAll('.chip'), function(c){ c.addEventListener('click', function(){ Array.prototype.forEach.call(g.querySelectorAll('.chip'), function(x){ x.classList.remove('on'); }); c.classList.add('on'); refresh(); }); }); });
-  ['#cf-name','#cf-brand','#cf-email','#cf-notes'].forEach(function(id){ var el = $(id); if(el) el.addEventListener('input', refresh); });
-  refresh();
-  var send = $('#cf-send'), err = $('#cf-err'), em = $('#cf-email');
-  if(send){ send.addEventListener('click', function(){
-    var e = val('#cf-email'), ok = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e);
-    if(err) err.style.display = ok ? 'none' : 'block'; if(em) em.classList.toggle('bad', !ok);
-    if(!ok){ if(em) em.focus(); return; }
-    window.location.href = 'mailto:chfeyn@gmail.com?subject=' + encodeURIComponent('Project brief — ' + (val('#cf-brand') || val('#cf-name') || 'new client')) + '&body=' + encodeURIComponent(briefText());
-  }); }
-  var cp = $('#cf-copy');
-  if(cp){ cp.addEventListener('click', function(){ var t = briefText(); if(navigator.clipboard){ navigator.clipboard.writeText(t); cp.textContent = 'Copied'; setTimeout(function(){ cp.textContent = 'Copy'; }, 1800); } }); }
+})();
+(function(){
+const mount=document.querySelector('#bp-main'); if(!mount)return;
+const Q={
+ goal:['scope','What are you building?','Start with the main job your next project needs to do.',[['store','An online store','Sell products or improve an existing shop.','storeStage'],['site','A business website','Show your work, get leads or take bookings.','siteGoal'],['app','An app or business system','Build a tool for customers or your team.','reviewGoal'],['security','A security review','Review a site you already operate.','reviewGoal'],['advisory','Business and operations services','Work on systems, financial workflows, data and growth.','advisory']]],
+ storeStage:['scope','Do you already sell online?','We’ll only ask about a move if there’s something to move.',[['existing','I have an existing store','','storeAction'],['new','I’m opening a new store','','catalog']]],
+ storeAction:['detail','Keep your platform or move?','This changes what we recommend and what needs a closer look.',[['keep','Keep my platform','Improve the shop without moving the catalog.','priority'],['move','Move to another platform','Plan the transfer before changing anything.','migration'],['unsure','Help me decide','Compare the options before committing.','priority']]],
+ migration:['detail','What needs to move?','Choose the closest fit. We’ll verify the scope with you.',[['products','Products and images','','priority'],['history','Products, customers and order history','','priority'],['integration','A catalog plus connected systems','','priority']]],
+ catalog:['detail','How large is your first catalog?','An estimate is enough for the first plan.',[['small','Up to 25 products','','priority'],['medium','26–100 products','','priority'],['large','More than 100 products','','priority']]],
+ siteGoal:['detail','What should visitors do first?','Pick the action that matters most.',[['leads','Ask for a quote','A clear route from the offer to the first conversation.','timeline'],['book','Book an appointment','A way to choose a service and request a time.','timeline'],['show','Explore the brand','A focused portfolio or editorial presence.','timeline']]],
+ priority:['detail','What would improve the store most?','Choose the first problem to solve.',[['checkout','A clearer route to checkout','','timeline'],['discovery','Easier product discovery','','timeline'],['launch','A first store that’s ready to run','','timeline']]],
+ reviewGoal:['detail','What should we focus on?','Your Blueprint will identify a useful first phase.',[['customer','Customer experience','','timeline'],['team','Internal operations','','timeline'],['plan','Discovery and planning','','timeline']]],
+ timeline:['detail','When do you want to start?','This helps us suggest a sensible order of work.',[['soon','As soon as we can','','result'],['month','In the next few months','','result'],['flex','I’m flexible','','result']]]};
+const advisory={
+ operations:['Operating systems','Where do operations lose the most time?',['Handoffs and approvals','Manual or repeated work','Work spread across tools'],'Map the workflow, ownership and where work stalls before recommending a system.'],
+ finance:['Financial systems','Which finance workflow needs attention?',['Cash flow and forecasting','Invoicing and collections','Reporting and reconciliation'],'Review the current process and its data sources with the finance owner before proposing changes.'],
+ solving:['Problem solving','What is the main issue you want to understand?',['A recurring bottleneck','A one-off business problem','The root cause is unclear'],'Define the problem and evidence before choosing a fix.'],
+ analysis:['Data analysis','What do you need from the data?',['Check and clean the data','Understand a trend or anomaly','Answer a specific question'],'Review the data sources, quality and question before choosing the analysis.'],
+ analytics:['Business analytics','Which decision should the analysis support?',['Sales or customer performance','Costs and profitability','Planning and forecasting'],'Define the decision, key measures and baseline before building the analysis.'],
+ feasibility:['Feasibility study','What are you considering?',['A new venture or service','A new market or location','A major change or investment'],'Test demand, costs and operational assumptions before recommending a next step.'],
+ evaluation:['Evaluation','What should we evaluate?',['A process or initiative','A tool or vendor','An existing business or service'],'Agree on success criteria and available evidence before scoring the options.'],
+ development:['Business development','Where do you want to grow?',['New customers or markets','Partnerships or channels','Expand an existing offering'],'Review your offer, audience and capacity before selecting a growth path.'],
+ intelligence:['Business intelligence','What should your team see more clearly?',['A shared KPI dashboard','Data across multiple tools','Regular executive reporting'],'Map source systems, metric definitions and ownership before building dashboards.']};
+Q.advisory=['scope','What kind of business help do you need?','Pick the service closest to the outcome you want.',Object.entries(advisory).map(([id,[name]])=>[id,name,'','adv_'+id])];
+for(const [id,[,question,options]] of Object.entries(advisory)) Q['adv_'+id]=['detail',question,'Choose the closest fit. We’ll use it to prepare your review.',options.map((option,i)=>['focus'+i,option,'','timeline'])];
+
+advisory.chat=['Omnichannel chatbot agent','What should the agent handle first?',['Frequently asked questions','Lead intake and human handoff','Multiple workflows and integrations'],'Choose the channels and handoff rules; pilot one channel before expanding.'];
+advisory.schedule=['Work schedule organization','What needs to run on a better schedule?',['Team schedules and coverage','Client appointments','Recurring work and deadlines'],'Map calendars, roles and exceptions, then test a simple scheduling rhythm.'];
+advisory.roadmap=['Phased business target roadmap','What target should the roadmap serve?',['Sales and qualified leads','Retention or repeat orders','Operational capacity and delivery'],'Choose a measurable target and baseline before committing to milestones.'];
+const targetText={sales:'Qualified inquiries and conversion',repeat:'Repeat orders or retained clients',time:'Response time or hours saved',unsure:'One baseline measure agreed with you'};
+const names={small:'Under $5,000/mo',growing:'$5,000–$24,999/mo',scale:'$25,000–$99,999/mo',large:'$100,000+/mo'};
+/* CHFEYN_PRICING_START */
+const rateCard = {
+  "site": [2400, 4200, 99, 199, "Small business website: up to five pages, supplied content and one inquiry form."],
+  "siteFocused": [1500, 2300, 99, 199, "Focused first phase: one responsive landing page with supplied content and one inquiry form."],
+  "siteDiscovery": [450, 950, 0, 0, "Website scope review: one journey, requirements and a phased build brief. No build included."],
+  "storeNew": [2800, 4800, 149, 299, "New store: one theme, up to 25 supplied products and standard checkout setup."],
+  "storeKeep": [1200, 2600, 149, 299, "Existing store: improve one buying journey on the current theme, with no platform move."],
+  "storeDiscovery": [500, 1250, 0, 0, "Store scope review: one launch or optimization plan. No build or data transfer included."],
+  "storeMigration": [650, 1450, 0, 0, "Migration discovery: inventory the source data and dependencies and map a test transfer. No live transfer included."],
+  "app": [1800, 3000, 0, 0, "Discovery sprint: one workflow, screen outline and build plan. No app development included."],
+  "appFocused": [900, 1500, 0, 0, "Quick scope: one workshop, screen list and next-step brief. No app development included."],
+  "security": [550, 1200, 0, 0, "Defensive baseline review for one site you operate: configuration and public-facing hygiene, with a prioritized fix list. No penetration test or compliance certification."],
+  "operations": [700, 1600, 0, 0, "Map one workflow, owners and handoffs; recommend changes. No implementation included."],
+  "finance": [850, 1900, 0, 0, "Review one finance workflow and its reporting inputs. No bookkeeping, tax advice or financial audit."],
+  "solving": [450, 1000, 0, 0, "Diagnose one business bottleneck, assess the evidence and recommend a next step."],
+  "analysis": [500, 1200, 0, 0, "Analyze one supplied dataset to answer one business question and summarize the findings."],
+  "analytics": [750, 1700, 0, 0, "Analyze one decision using a small KPI set and one supplied source."],
+  "feasibility": [1250, 2500, 0, 0, "Desk study for one offer and one market: check demand, assumptions and costs. No primary research or investment advice."],
+  "evaluation": [500, 1150, 0, 0, "Score one initiative or up to three tool options against agreed criteria."],
+  "development": [900, 1900, 0, 0, "Evaluate one audience or channel and recommend a first business-development pilot."],
+  "intelligence": [1300, 2600, 0, 0, "One starter KPI dashboard from one clean source. No integrations or automated pipeline included."],
+  "intelligenceFocused": [600, 1100, 0, 0, "KPI and data-source brief for a future dashboard. No dashboard build included."],
+  "chat": [900, 1700, 190, 390, "One supported inbox: FAQ or lead intake, approved answers and human handoff. Additional channels, platform approval and usage are separate."],
+  "chatDiscovery": [450, 900, 0, 0, "Channel discovery: confirm eligible platforms, permissions and a single-inbox pilot plan. No setup included."],
+  "schedule": [450, 1100, 0, 0, "Organize one team calendar or recurring work schedule: coverage, responsibilities and exceptions."],
+  "roadmap": [650, 1500, 0, 0, "Define one measurable target and a phased plan with a baseline, pilot and review."],
+  "advisoryFocused": [350, 650, 0, 0, "Focused first phase: one scoping workshop and a written next step. No implementation or full study included."]
+};
+/* CHFEYN_PRICING_END */
+const realUSD=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+function band(lo,hi){return lo===hi?realUSD(lo):realUSD(lo)+'–'+realUSD(hi);}
+function scopeReview(a){
+ const factors=[]; if(a.origin==='established')factors.push('reuse what works'); if(a.origin==='integrated')factors.push('map connected systems first'); if(a.sales==='large'||a.sales==='scale')factors.push('protect existing volume with a staged rollout'); if(a.sales==='pre')factors.push('prove demand before adding complexity'); if(a.activity==='services')factors.push('prioritise the service-to-inquiry journey'); if(a.activity==='retail')factors.push('protect catalog and checkout continuity'); if(a.activity==='mixed')factors.push('start with one journey before adding another');
+ const low=a.capital==='low', complex=a.origin==='integrated'||a.origin==='unknown'||a.activity==='mixed'; let key=a.goal==='advisory'?a.advisory:a.goal, focused=false;
+ if(a.goal==='site')key=complex||a.siteGoal==='book'?'siteDiscovery':low?'siteFocused':'site';
+ if(a.goal==='store')key=a.storeAction==='move'?'storeMigration':complex||a.storeAction==='unsure'||a.catalog==='large'||a.catalog==='medium'||low?'storeDiscovery':a.storeAction==='keep'?'storeKeep':'storeNew';
+ if(a.goal==='app'&&(low||complex))key='appFocused';
+ if(key==='chat'&&(complex||a.chatChannels!=='one'||a.adv_chat==='focus2'))key='chatDiscovery';
+ if(key==='intelligence'&&(complex||low||a.adv_intelligence!=='focus0'))key='intelligenceFocused';
+ if(a.goal==='advisory'&&low&&['operations','finance','analytics','feasibility','development','roadmap'].includes(key)){key='advisoryFocused';focused=true;}
+ const [lo,hi,mlo,mhi,scope]=rateCard[key];
+ return {factors,scope,key,price:band(lo,hi),monthly:mlo?band(mlo,mhi)+'/mo':'No monthly fee in this phase',phase:(focused||low?'This is a first-phase option, not a check that the work fits your budget. ':'')+'Provisional USD ranges for the scope shown, not a fixed quote. The studio confirms scope and price in writing. Third-party fees and applicable taxes are separate. The Founding offer has separate terms.'};
+}
+Q.sales=['detail','What are your estimated monthly sales?','Choose a USD band, not an exact figure. This helps size the rollout, not set a surcharge.',[['pre','Not selling yet','','capital'],...Object.entries(names).map(([id,label])=>[id,label,'','capital']),['private','Unknown or prefer not to say','','capital']]];
+Q.capital=['detail','What capital can you set aside for this project?','Use an estimated USD budget, separate from overall sales. No bank or payment details.',[['low','Under $2,500','','activity'],['mid','$2,500–$7,499','','activity'],['high','$7,500–$19,999','','activity'],['plus','$20,000 or more','','activity'],['private','Not sure or prefer not to say','','activity']]];
+Q.activity=['detail','What type of business is this?','We’ll use this to prioritise the right workflow.',[['retail','Retail or product sales','','origin'],['services','Services or appointments','','origin'],['mixed','Mixed business model','','origin'],['other','Another business model','','origin']]];
+Q.origin=['detail','What are we starting with?','The amount we can reuse affects the work. Connected systems need a closer look.',[['fresh','Starting from scratch','','target'],['established','An existing setup we can build on','','target'],['integrated','Several connected tools or systems','','target'],['unknown','Advisory first / not sure yet','','target']]];
+Q.target=['detail','What should improve first?','We’ll turn that priority into a phased plan, without promising a result.',[['sales','More qualified leads or sales','','timeline'],['repeat','More repeat business','','timeline'],['time','Less time spent on manual work','','timeline'],['unsure','Help choosing a target','','timeline']]];
+for(const [id,[,question,options]] of Object.entries(advisory)) Q['adv_'+id]=['detail',question,'Choose the closest fit. We’ll use it to prepare your review.',options.map((option,i)=>['focus'+i,option,'','sales'])];
+Q.adv_chat[3].forEach(x=>x[3]='chatChannels');
+Q.chatChannels=['detail','Which channels should we start with?','Start with your highest-priority inbox. We’ll verify what each platform supports and what account permissions are needed.',[['one','Website chat or one messaging inbox','','sales'],['social','Social and messaging inboxes','For example WhatsApp, Instagram or Messenger.','sales'],['broad','Multiple customer contact channels','We’ll review eligibility and map a human handoff before promising coverage.','sales']]];
+Q.advisory[3]=Object.entries(advisory).map(([id,[name]])=>[id,name,'','adv_'+id]);
+for(const k of ['siteGoal','priority','reviewGoal'])Q[k][3].forEach(x=>x[3]='sales');
+
+const channels=['Zoom','FaceTime','WhatsApp','Messenger','Phone call','In person'];
+let steps=[], page='goal', pick='', selectedChannel='', blueprint;
+function make(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e;}
+function add(p,tag,text,cls){const e=make(tag,text,cls);p.append(e);return e;}
+function action(p,text,cls,fn){const e=add(p,'button',text,cls);e.type='button';e.addEventListener('click',fn);return e;}
+function focus(){mount.querySelector('h3')?.focus({preventScroll:true});const r=mount.getBoundingClientRect();if(r.top<90||r.top>innerHeight-130)window.scrollTo({top:window.scrollY+mount.closest('.bp-shell').getBoundingClientRect().top-96,behavior:'instant'});}
+function header(k,title,desc){add(mount,'div',k,'bp-kicker');const h=add(mount,'h3',title);h.tabIndex=-1;if(desc)add(mount,'p',desc,'bp-intro');}
+function move(target){page=target;render(true);}
+function back(){const last=steps.pop();if(last){page=last.node;pick=last.id;render(true);}}
+function result(){const a=Object.fromEntries(steps.map(x=>[x.node,x.id])), reasons=[];
+let name='Presence', label='Website', human=false;
+if(a.goal==='store'){label='Online store';if(a.storeAction==='move'){human=true;reasons.push('Audit the source catalog and prepare a transfer plan before changing platforms.');if(a.migration==='history')reasons.push('Check whether customer and order history can move safely, including consent and data limits.');if(a.migration==='integration')reasons.push('Map connected systems and stage a test transfer before launch.');}else if(a.storeAction==='keep'){reasons.push('Keep the current platform and improve the customer journey first.');}else if(a.storeAction==='unsure'){human=true;reasons.push('Compare keeping the current platform with a move before quoting.');}else{reasons.push('Set up the catalog, product pages and core checkout before launch.');if(a.catalog==='large'){human=true;reasons.push('Review the catalog and import scope before estimating.');}}const priorities={checkout:'Prioritise mobile checkout and the steps that lead to it.',discovery:'Prioritise product categories, navigation and wayfinding.',launch:'Prioritise a launch-ready storefront and its basic operations.'};reasons.push(priorities[a.priority]);}
+else if(a.goal==='site'){const site={leads:'Build around one clear path from services to a quote request.',book:'Plan a booking journey, including service choices and calendar ownership.',show:'Make the portfolio the centre of the site, with a clear route to contact.'};reasons.push(site[a.siteGoal]);if(a.siteGoal==='book'){human=true;reasons.push('Check your calendar and booking requirements before giving a price.');}}
+else if(a.goal==='advisory'){const [service,,,recommendation]=advisory[a.advisory];label=service;name='Studio review';human=true;const f=steps.find(x=>x.node==='adv_'+a.advisory);reasons.push('Review focus: '+f.label+'.',recommendation);if(a.advisory==='chat')reasons.push('Verify channel eligibility and account permissions, agree when the agent hands off to a person, and test one inbox first.');}
+else{human=true;label=a.goal==='app'?'App or business system':'Security review';name=a.goal==='app'?'Platform or Command':'Shield';const need={customer:'Start with a map of the customer journey.',team:'Start with a map of your team’s workflows.',plan:'Start with a discovery review and agree the scope first.'};reasons.push(need[a.reviewGoal]);}
+if(a.timeline==='soon')reasons.push('Confirm scope and availability before committing to a start date.');
+const quote=scopeReview(a); const target=targetText[a.target]; const roadmap=['Measure · Agree the baseline: '+target+'.','Pilot · Start with one workflow, channel or customer journey.','Review & expand · Compare results with the baseline; expand only if the pilot supports it.']; return {label,name,reasons,human,quote,roadmap,scope:steps.filter(i=>!['sales','capital'].includes(i.node)).map(i=>i.label)};}
+function summary(){return ['Chfeyn Project Blueprint',blueprint.label+' / '+blueprint.name,'','Project answers:',...blueprint.scope.map(x=>'- '+x),'','Recommended next steps:',...blueprint.reasons.map(x=>'- '+x),'','Phased roadmap:',...blueprint.roadmap.map(x=>'- '+x),'','Pricing and availability subject to studio review.'].join('\n');}
+function render(shouldFocus){mount.replaceChildren();const phase=page==='result'||page==='consult'?'result':Q[page][0];document.querySelectorAll('[data-bp-rail]').forEach(e=>{if(e.dataset.bpRail===phase)e.setAttribute('aria-current','step');else e.removeAttribute('aria-current');});
+if(page==='result'){
+blueprint=result();header('Your project blueprint',blueprint.label+' plan','A starting point based on your answers.');
+add(mount,'div',blueprint.name+(blueprint.name==='Studio review'?'':blueprint.human?' · scope review':' · suggested first phase'),'bp-chip');
+const list=add(mount,'ul','','bp-reasons');blueprint.reasons.forEach(t=>add(list,'li',t));
+const prices=add(mount,'dl','','bp-price');const pairs=[['One-time project',blueprint.quote.price],['Monthly service',blueprint.quote.monthly]];for(const [label,value] of pairs){const tile=add(prices,'div','','bp-tile');add(tile,'dt',label);add(tile,'dd',value);}
+add(mount,'p',blueprint.quote.scope,'bp-intro');add(mount,'p',blueprint.quote.phase,'bp-muted'); if(blueprint.quote.factors.length)add(mount,'p','Sizing notes: '+blueprint.quote.factors.join('; ')+'.','bp-muted bp-sizing'); const road=add(mount,'div','','bp-road');add(road,'h4','A phased plan');const ol=add(road,'ol');blueprint.roadmap.forEach(line=>add(ol,'li',line));
+const bar=add(mount,'div','','bp-actions');action(bar,'Request a consultation','pill',()=>{selectedChannel='';move('consult');});action(bar,'Edit answers','bp-back',back);const msg=add(mount,'p','','bp-status');action(bar,'Copy plan','bp-back',async()=>{try{await navigator.clipboard.writeText(summary());msg.textContent='Blueprint copied.';}catch{msg.textContent='Copy unavailable. Open a consultation draft to keep your Blueprint.';}});
+}else if(page==='consult'){
+header('Consultation request','How should we talk?','Choose your preferred channel and tell us when you are usually free. This does not book a time.');
+const g=add(mount,'div','','bp-opts');const prefs=add(mount,'div','','bp-fields');const l=add(prefs,'label','Preferred day, time and time zone (optional)');const detail=add(l,'input');detail.placeholder='Example: Tuesday afternoon, Eastern time';detail.maxLength=160;
+const bar=add(mount,'div','','bp-actions');const draft=action(bar,'Open email draft','pill',()=>{if(!selectedChannel)return;const body=['Hello Chfeyn,','I’d like to request a consultation.','Preferred channel: '+selectedChannel,'Availability: '+(detail.value.trim()||'Flexible'),'','',summary()].join('\n');window.location.href='mailto:chfeyn@gmail.com?subject='+encodeURIComponent('Chfeyn consultation request')+'&body='+encodeURIComponent(body);notice.textContent='Review and send your email to request a time. Nothing is booked yet.';});draft.disabled=true;
+for(const c of channels){const e=action(g,c,'bp-choice',()=>{selectedChannel=c;g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===e)));draft.disabled=false;});e.setAttribute('aria-pressed','false');}
+action(bar,'Back to Blueprint','bp-back',()=>move('result'));add(mount,'p','If a time is available, the studio can confirm the meeting details by email.','bp-muted');const notice=add(mount,'p','','bp-status');
+}else{const q=Q[page];header('Question '+String(steps.length+1).padStart(2,'0'),q[1],q[2]);const g=add(mount,'div','','bp-opts');const bar=add(mount,'div','','bp-actions');const next=action(bar,page==='timeline'?'See my Blueprint':'Continue','pill',()=>{const x=q[3].find(x=>x[0]===pick);if(!x)return;steps.push({node:page,id:x[0],label:x[1]});pick='';move(x[3]);});next.disabled=!pick;
+for(const x of q[3]){const e=action(g,x[1],'bp-choice',()=>{pick=x[0];g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===e)));next.disabled=false;});if(x[2])add(e,'span',x[2]);e.setAttribute('aria-pressed',String(pick===x[0]));}if(page==='sales'||page==='capital')add(mount,'p','These bands stay in this browser session and are omitted from your copied plan and email draft.','bp-muted');if(steps.length)action(bar,'Back','bp-back',back);
+}
+if(shouldFocus)focus();}
+render(false);
 })();
 </script>
 </div>
