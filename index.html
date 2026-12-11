@@ -22,7 +22,9 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 @keyframes cf-glint { 0%,20% { background-position:130% 0,0 0; } 70%,100% { background-position:-30% 0,0 0; } }
 .cf .mono { font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; color:#dca466; }
 .cf .wrap { padding:0 6vw; max-width:1360px; margin:0 auto; }
-.cf .nav { display:flex; align-items:center; justify-content:space-between; padding:22px 6vw; position:relative; z-index:20; }
+.cf .nav { display:flex; align-items:center; justify-content:space-between; padding:16px 6vw; position:fixed; top:0; left:0; right:0; z-index:100; background:rgba(10,10,11,.82); -webkit-backdrop-filter:blur(14px) saturate(1.2); backdrop-filter:blur(14px) saturate(1.2); border-bottom:1px solid rgba(201,169,106,.18); }
+.cf .navsp { height:110px; }
+.cf section[id], .cf div[id] { scroll-margin-top:116px; }
 .cf .lg-nav { height:62px; width:auto; display:block; }
 .cf .nav nav { display:flex; gap:34px; } .cf .nav nav button { font-size:13.5px; letter-spacing:.06em; opacity:.75; } .cf .nav nav button:hover { opacity:1; color:var(--au2); }
 .cf .nav-r { display:flex; align-items:center; gap:12px; }
@@ -159,6 +161,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
   .cf .sec { padding:76px 6vw; } .cf .fld { grid-template-columns:1fr; } .cf .bf { padding:24px 20px 26px; border-radius:24px; }
   .cf .devf { max-width:360px; border-radius:46px; } .cf .term { font-size:11px; } .cf .hero p.lead { font-size:17px; }
   .cf .medw { max-width:400px; } .cf .coinw { transform:scale(.82); } .cf .lg-nav { height:44px; }
+  .cf .navsp { height:92px; } .cf section[id], .cf div[id] { scroll-margin-top:98px; }
   .cf .offer { padding:40px 7vw; } .cf .rvl { transition-duration:.6s; }
 }
 @media (prefers-reduced-motion:reduce) { .cf .ribbon > div,.cf .atk,.cf .shine,.cf .spark,.cf .cshadow,.cf .orbit.o1,.cf .orbit.o2,.cf .term .cur { animation:none !important; } .cf .spark { display:none; } .cf .rvl { opacity:1; transform:none; transition:none; } }
@@ -174,6 +177,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
     <button data-go="layers">Layers</button><button data-go="work">Work</button><button data-go="shield">Security</button><button data-go="phone">Phone-first</button><button data-go="offer">Offer</button><button data-go="process">Process</button><button data-go="brief" style="color:#E8D3A0">Start a project</button>
   </div>
 </header>
+<div class="navsp" aria-hidden="true"></div>
 
 <section class="hero">
   <div>
