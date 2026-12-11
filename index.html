@@ -16,6 +16,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..650;1,6..72,400..650&amp;display=swap">
 </head>
 <body>
 <!-- CHFEYN homepage section - luxury gold-on-dark studio site -->
@@ -28,7 +31,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 .cf * { box-sizing:border-box; } .cf h1,.cf h2,.cf h3,.cf h4,.cf p { margin:0; }
 .cf button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; padding:0; -webkit-tap-highlight-color:transparent; }
 .cf a { color:inherit; text-decoration:none; }
-.cf h1,.cf h2,.cf h3 { font-family:'Cormorant Garamond',serif; font-weight:600; letter-spacing:-.01em; }
+.cf h1,.cf h2,.cf h3,.cf h4 { font-family:'Newsreader',Georgia,serif; font-weight:500; font-optical-sizing:auto; letter-spacing:-.015em; }
 .cf em { font-style:italic; background:var(--glint),var(--dome); background-size:260% 100%,100% 100%; background-repeat:no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent !important; -webkit-text-fill-color:transparent; font-weight:700; padding:0 .04em; animation:cf-glint 6s ease-in-out infinite; }
 @keyframes cf-glint { 0%,20% { background-position:130% 0,0 0; } 70%,100% { background-position:-30% 0,0 0; } }
 .cf .mono { font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; color:#dca466; }
@@ -50,7 +53,8 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 /* hero + medallion */
 .cf .hero { display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:30px 6vw 90px; max-width:1360px; margin:0 auto; position:relative; }
 .cf .hero::before { content:''; position:absolute; right:-10%; top:-10%; width:70%; height:120%; background:radial-gradient(closest-side,rgba(201,169,106,.16),transparent 70%); pointer-events:none; }
-.cf .hero h1 { font-size:clamp(46px,6.2vw,98px); line-height:.98; margin:22px 0 26px; font-weight:700; }
+.cf .hero h1 { font-size:clamp(64px,6.9vw,94px); line-height:.96; margin:22px 0 26px; letter-spacing:-.027em; text-wrap:balance; }
+.cf .hero h1 em,.cf h2 em,.cf h3 em { font-weight:500; }
 .cf .hero p.lead { font-size:18px; color:#CFC8BA; max-width:520px; } .cf .hero-b { display:flex; gap:12px; flex-wrap:wrap; margin-top:34px; }
 .cf .hero-n { display:flex; gap:34px; margin-top:46px; flex-wrap:wrap; } .cf .hero-n div b { display:block; font-family:'Cormorant Garamond'; font-size:30px; line-height:1; background:var(--glint),var(--dome); background-size:260% 100%,100% 100%; background-repeat:no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent; animation:cf-glint 6s ease-in-out infinite; } .cf .hero-n div span { font-size:12.5px; color:var(--mut); letter-spacing:.06em; }
 .cf .medw { position:relative; width:100%; max-width:470px; margin:0 auto; aspect-ratio:1/1.06; display:grid; place-items:center; perspective:1200px; transform-style:preserve-3d; }
@@ -144,7 +148,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 .cf .wk .glare { position:absolute; inset:0; z-index:3; pointer-events:none; border-radius:inherit; }
 .cf .wk-i { position:relative; aspect-ratio:16/10; overflow:hidden; } .cf .wk-i img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .8s cubic-bezier(.2,.8,.2,1); } .cf .wk:hover .wk-i img { transform:scale(1.06); } .cf .wk-i::after { content:''; position:absolute; inset:0; background:linear-gradient(transparent 55%,rgba(10,10,11,.85)); }
 .cf .wk-i .no { position:absolute; left:22px; bottom:16px; z-index:2; font-family:'Cormorant Garamond'; font-style:italic; font-size:54px; line-height:1; background:var(--glint),var(--dome); background-size:260% 100%,100% 100%; background-repeat:no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent; }
-.cf .wk-b { padding:24px 26px 26px; display:flex; flex-direction:column; gap:10px; flex:1; } .cf .wk-b h3 { font-size:26px; letter-spacing:.1em; font-family:'Cinzel',serif; font-weight:700; } .cf .wk-b p { color:#BDB6A8; font-size:15.5px; }
+.cf .wk-b { padding:24px 26px 26px; display:flex; flex-direction:column; gap:10px; flex:1; } .cf .wk-b h3 { font-size:29px; letter-spacing:0; font-weight:550; } .cf .wk-b p { color:#BDB6A8; font-size:15.5px; }
 .cf .wk-t { display:flex; gap:7px; flex-wrap:wrap; margin-top:4px; } .cf .wk-t span { font-family:'JetBrains Mono'; font-size:10.5px; letter-spacing:.08em; padding:5px 11px; border:1px solid rgba(201,169,106,.45); border-radius:99px; color:#dca466; text-transform:uppercase; } .cf .wk-b .pill { margin-top:auto; align-self:flex-start; }
 .cf .note { margin-top:26px; font-size:13.5px; color:var(--mut); display:flex; gap:10px; align-items:center; } .cf .note::before { content:''; width:8px; height:8px; border-radius:50%; background:var(--au); flex:none; }
 .cf .sh { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
@@ -177,7 +181,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 @media (max-width:980px) {
   .cf .nav nav,.cf .nav-r .pill { display:none; } .cf .menub { display:grid; }
   .cf .coinw { width:min(330px,86vw); } .cf .wl { font-size:clamp(44px,13.4vw,58px); }
-  .cf .hero { grid-template-columns:1fr; padding-bottom:60px; gap:44px; } .cf .hero h1 { font-size:clamp(44px,12.5vw,70px); }
+  .cf .hero { grid-template-columns:1fr; padding-bottom:60px; gap:44px; } .cf .hero h1 { font-size:clamp(38px,12vw,70px); line-height:.94; }
   .cf .layers { grid-template-columns:1fr; } .cf .ly { min-height:0; }
   .cf .work { grid-template-columns:none; display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:14px; margin-left:-6vw; margin-right:-6vw; padding:0 6vw 20px; scrollbar-width:none; } .cf .wk { flex:0 0 82%; scroll-snap-align:center; }
   .cf .sh,.cf .ph,.cf .brief { grid-template-columns:1fr; gap:40px; } .cf .ph-i { max-width:420px; margin:0 auto; }
