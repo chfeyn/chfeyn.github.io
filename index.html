@@ -21,6 +21,9 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 .cf em { font-style:italic; background:var(--glint),var(--dome); background-size:260% 100%,100% 100%; background-repeat:no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent !important; -webkit-text-fill-color:transparent; font-weight:700; padding:0 .04em; animation:cf-glint 6s ease-in-out infinite; }
 @keyframes cf-glint { 0%,20% { background-position:130% 0,0 0; } 70%,100% { background-position:-30% 0,0 0; } }
 .cf .mono { font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; color:#dca466; }
+.cf .caps { margin-top:36px; padding:20px 0; border-top:1px solid rgba(201,169,106,.28); border-bottom:1px solid rgba(201,169,106,.28); display:flex; flex-wrap:wrap; gap:12px 0; justify-content:center; align-items:center; }
+.cf .caps span { font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; color:#dca466; }
+.cf .caps i { width:5px; height:5px; margin:0 22px; background:var(--gold,#C9A96A); transform:rotate(45deg); opacity:.55; }
 .cf .wrap { padding:0 6vw; max-width:1360px; margin:0 auto; }
 .cf .nav { display:flex; align-items:center; justify-content:space-between; padding:16px 6vw; position:fixed; top:0; left:0; right:0; z-index:100; background:rgba(10,10,11,.82); -webkit-backdrop-filter:blur(14px) saturate(1.2); backdrop-filter:blur(14px) saturate(1.2); border-bottom:1px solid rgba(201,169,106,.18); }
 .cf .navsp { height:110px; }
@@ -312,11 +315,12 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
   <div class="mono">Packages</div>
   <h2>Three ways in. <em>One standard.</em></h2>
   <p class="sub">Every package carries the same three layers: surface, structure and shield. What changes is how far we take them, from the site your clients see to the system that runs your company.</p>
+  <div class="caps"><span>Business Solutions</span><i></i><span>Business Development</span><i></i><span>Business Management</span><i></i><span>Business Intelligence</span><i></i><span>FinTech</span></div>
   <div class="layers">
     <div class="ly s"><div class="n">01</div><h3>Presence</h3><p class="d">The site your brand deserves, designed, built and secured by one studio.</p><ul><li>Luxury website or online store</li><li>Booking, ordering and membership flows</li><li>Security and speed from the first day</li><li>Hosting and monthly care included</li></ul><div class="tags"><span>Website</span><span>Store</span><span>Care</span></div></div>
     <div class="ly b"><div class="n">02</div><h3>Platform</h3><p class="d">Everything in Presence, carried into your clients' pockets and your public name.</p>
       <ul><li>Mobile app for iOS and Android</li><li>Review and rating system that grows your reputation</li><li>Loyalty, repeat orders and client accounts</li><li>Admin tools your team actually uses</li></ul><div class="tags"><span>Apps</span><span>Reviews</span><span>Loyalty</span></div></div>
-    <div class="ly g"><div class="n">03</div><h3>Command</h3><p class="d">Everything in Platform, plus the systems that run the business itself.</p><ul><li>A complete custom system for your company</li><li>Operations setup, from daily workflow to full ERP</li><li>Live finance dashboard: every change in the business, the moment it happens</li><li>Business analysis with financial and operational recommendations</li></ul><div class="tags"><span>Systems</span><span>Operations</span><span>Finance</span></div></div>
+    <div class="ly g"><div class="n">03</div><h3>Command</h3><p class="d">Everything in Platform, plus the systems that run the business itself.</p><ul><li>A complete custom system for your company</li><li>Operations setup, from daily workflow to full ERP</li><li>Live finance dashboard: every change in the business, the moment it happens</li><li>Business intelligence: analysis with financial and operational recommendations</li></ul><div class="tags"><span>Systems</span><span>Operations</span><span>Finance</span></div></div>
   </div>
 </section>
 
@@ -367,7 +371,7 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 <footer class="foot">
   <img class="lg-foot" src="assets/chfeyn-logo.png" alt="Chfeyn" />
   <div class="cols">
-    <div><b>Studio</b>Web design · Engineering · Security<br />Working worldwide, remote-first.</div>
+    <div><b>Studio</b>Web design · Engineering · Security · Business solutions<br />Working worldwide, remote-first.</div>
     <div><b>Contact</b><a href="mailto:chfeyn@gmail.com" style="color:var(--iv)">chfeyn@gmail.com</a><br /><a href="tel:+13474845219" style="color:var(--iv)">+1 347-484-5219</a> (Phone &amp; <a href="https://wa.me/13474845219" style="color:var(--iv)">WhatsApp</a>)<br />Replies within one business day.</div>
     <div><b>Principles</b>Phone first.<br />Accessible.<br />Secure by default.</div>
   </div>
