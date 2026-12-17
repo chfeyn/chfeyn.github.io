@@ -28,4 +28,40 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/founder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/founder/"/>
   </url>
+  <url><loc>https://chfeyn.com/services/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/services/web-design/"/>
+  </url>
+  <url><loc>https://chfeyn.com/es/services/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/services/web-design/"/>
+  </url>
+  <url><loc>https://chfeyn.com/ar/services/web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/services/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/services/web-design/"/>
+  </url>
+  <url><loc>https://chfeyn.com/services/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/services/security/"/>
+  </url>
+  <url><loc>https://chfeyn.com/es/services/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/services/security/"/>
+  </url>
+  <url><loc>https://chfeyn.com/ar/services/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chfeyn.com/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://chfeyn.com/es/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chfeyn.com/ar/services/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chfeyn.com/services/security/"/>
+  </url>
 </urlset>
