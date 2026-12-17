@@ -69,7 +69,25 @@ footer .social-home{margin-block-start:9px}
 @media(min-width:981px) and (max-width:1239px){.cf .nav nav,.cf .nav-r .pill{display:none}.cf .menub{display:grid}}
 .cf .hero h1{font-size:clamp(37px,5.05vw,82px)}
 .cf .hero .studio-services li{max-width:100%;white-space:normal}
-.cf .bp-choice,.cf .bp-price dd{overflow-wrap:anywhere}</style><link href="https://chfeyn.com/es/" rel="canonical"/><link href="https://chfeyn.com/" hreflang="en" rel="alternate"/><link href="https://chfeyn.com/ar/" hreflang="ar" rel="alternate"/><link href="https://chfeyn.com/es/" hreflang="es-US" rel="alternate"/><link href="https://chfeyn.com/" hreflang="x-default" rel="alternate"/><meta content="website" property="og:type"/><meta content="Chfeyn" property="og:site_name"/><meta content="Chfeyn | Estudio de diseño web, desarrollo y seguridad" property="og:title"/><meta content="Chfeyn: diseño y desarrollo web, ciberseguridad, análisis de datos, inteligencia de negocios, fintech y sistemas financieros, operaciones y soluciones empresariales." property="og:description"/><meta content="https://chfeyn.com/es/" property="og:url"/><meta content="https://chfeyn.com/assets/og-image.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="es_US" property="og:locale"/><meta content="summary_large_image" name="twitter:card"/></head>
+.cf .bp-choice,.cf .bp-price dd{overflow-wrap:anywhere}</style><link href="https://chfeyn.com/es/" rel="canonical"/><link href="https://chfeyn.com/" hreflang="en" rel="alternate"/><link href="https://chfeyn.com/ar/" hreflang="ar" rel="alternate"/><link href="https://chfeyn.com/es/" hreflang="es-US" rel="alternate"/><link href="https://chfeyn.com/" hreflang="x-default" rel="alternate"/><meta content="website" property="og:type"/><meta content="Chfeyn" property="og:site_name"/><meta content="Chfeyn | Estudio de diseño web, desarrollo y seguridad" property="og:title"/><meta content="Chfeyn: diseño y desarrollo web, ciberseguridad, análisis de datos, inteligencia de negocios, fintech y sistemas financieros, operaciones y soluciones empresariales." property="og:description"/><meta content="https://chfeyn.com/es/" property="og:url"/><meta content="https://chfeyn.com/assets/og-image.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="es_US" property="og:locale"/><meta content="summary_large_image" name="twitter:card"/><style>
+/* Keep anchor destinations below the fixed header and preserve keyboard focus in the carousel. */
+.cf #work,.cf section[id],.cf .band[id]{scroll-margin-top:clamp(94px,calc(var(--cf-header-h, 95px) + 12px),140px)}
+.cf .wk:focus-visible{outline:3px solid transparent;outline-offset:-4px}
+.cf .wk:focus-visible::after{content:"";position:absolute;inset:1px;z-index:4;border:3px solid #f5d797;border-radius:inherit;pointer-events:none}
+.cf .nav :is(a,button,summary):focus-visible{outline:2px solid #f5d797;outline-offset:3px}
+@media (min-width:1240px){
+  html .cf .nav{gap:14px;padding-inline:4vw}
+  html .cf .nav .lg-nav{width:170px;height:auto}
+  html .cf .nav nav{gap:clamp(10px,1.05vw,20px)}
+  html .cf .nav-r .pill{display:inline-flex;white-space:nowrap;padding-inline:16px}
+}
+@media (min-width:981px) and (max-width:1239px){
+  html .cf .nav nav,html .cf .nav-r .pill{display:none}
+  html .cf .nav .menub{display:grid}
+}
+@media(forced-colors:active){.cf .wk:focus-visible::after{border-color:Highlight}.cf .nav :is(a,button,summary):focus-visible{outline-color:Highlight}}
+</style>
+</head>
 <body>
 <!-- CHFEYN homepage section - luxury gold-on-dark studio site -->
 <div class="cf" id="cf-top">
@@ -263,11 +281,18 @@ html, body { margin:0; padding:0; background:#0A0A0B; overflow-x:hidden; }
 <nav>
 <a href="#layers">Capas</a><a href="#packages">Paquetes</a><a href="#work">Proyectos</a><a href="#shield">Seguridad</a><a href="#phone">Diseño móvil</a><a href="#offer">Oferta</a><a href="#process">Proceso</a><a href="/founder/" hreflang="en">Fundador (EN)</a>
 </nav>
-<div class="nav-r"><details class="locale-menu"><summary aria-label="Idioma: Español"><svg aria-hidden="true" fill="none" height="15" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="15"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span>ES</span><svg aria-hidden="true" class="locale-chevron" fill="none" height="8" stroke="currentColor" stroke-width="1.5" viewbox="0 0 12 8" width="10"><path d="m1 1 5 5 5-5"></path></svg></summary><ul><li><a dir="ltr" href="/" hreflang="en" lang="en">English</a></li><li><a aria-current="page" class="active" dir="ltr" href="/es/" hreflang="es-US" lang="es-US">Español</a></li><li><a dir="rtl" href="/ar/" hreflang="ar" lang="ar">العربية</a></li></ul></details><a class="pill" href="#brief">Inicia un proyecto</a><button aria-expanded="false" aria-label="Menú" class="menub" id="cf-menub"><span></span></button></div>
+<div class="nav-r"><details class="locale-menu"><summary aria-label="Idioma: Español"><svg aria-hidden="true" fill="none" height="15" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="15"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span>ES</span><svg aria-hidden="true" class="locale-chevron" fill="none" height="8" stroke="currentColor" stroke-width="1.5" viewbox="0 0 12 8" width="10"><path d="m1 1 5 5 5-5"></path></svg></summary><ul><li><a dir="ltr" href="/" hreflang="en" lang="en">English</a></li><li><a aria-current="page" class="active" dir="ltr" href="/es/" hreflang="es-US" lang="es-US">Español</a></li><li><a dir="rtl" href="/ar/" hreflang="ar" lang="ar">العربية</a></li></ul></details><a class="pill" href="#brief">Inicia un proyecto</a><button aria-expanded="false" aria-label="Menú" class="menub" aria-controls="cf-mpanel" id="cf-menub"><span></span></button></div>
 <div class="mpanel" hidden="" id="cf-mpanel">
 <a href="#layers">Capas</a><a href="#packages">Paquetes</a><a href="#work">Proyectos</a><a href="#shield">Seguridad</a><a href="#phone">Diseño móvil</a><a href="#offer">Oferta</a><a href="#process">Proceso</a><a href="/founder/" hreflang="en">Fundador (EN)</a><a href="#brief" style="color:#E8D3A0">Inicia un proyecto</a>
 </div>
 </header>
+<script>
+(()=>{const header=document.querySelector('.cf .nav');if(!header)return;
+const sync=()=>document.documentElement.style.setProperty('--cf-header-h',header.offsetHeight+'px');
+sync();if(typeof ResizeObserver==='function')new ResizeObserver(sync).observe(header);
+})();
+</script>
+
 <div aria-hidden="true" class="navsp"></div>
 <section class="hero">
 <div>
